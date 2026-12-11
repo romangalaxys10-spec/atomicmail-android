@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local config / secrets — never commit these
+local.properties
+*.keystore
+*.jks
+secrets.properties
+keystore.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Self-hosted CI runner state + secrets
+ci/data/
+.env
+.kotlin/
